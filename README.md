@@ -1,6 +1,6 @@
 # Projects — Kshitiz Saxena
 
-**AI Engineer & Founder of [Switch Automatic](https://switchautomatic.com).** I build AI voice agents and automation that answer calls, book jobs and run the back-office for US businesses — from research and system design to the last line of polish, shipped end-to-end.
+**AI Engineer & Founder of [Switch Automatic](https://switchautomatic.com).** I build AI voice agents and automation that answer calls, book jobs and run the back-office for businesses — from research and system design to the last line of polish, shipped end-to-end.
 
 This repo collects hand-built projects a recruiter can actually open, read and run. No templates, no boilerplate clones — real code I wrote to solve a real problem.
 
